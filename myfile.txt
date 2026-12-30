@@ -1,0 +1,4 @@
+Hello GitHub!
+This is my first text file created using Ubuntu.
+This file belongs to my CDAC lab project.
+
